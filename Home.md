@@ -4,7 +4,7 @@
 ### Components
 Here is a list of components supported by Core UI.
 #### Layout
-* Scaffold
+* [Scaffold](Scaffold)
 * Splash Screen
 * Header
 * TabBar
